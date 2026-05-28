@@ -1,0 +1,1315 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Roberta Forgerini · Psicóloga Clínica | TCC · São Carlos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Dancing+Script:wght@400;600&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<meta property="og:title" content="Roberta Forgerini · Psicóloga Clínica">
+<meta property="og:description" content="Especialista em Terapia Cognitivo Comportamental. Atendimentos online e presenciais em São Carlos/SP.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<style>
+
+  /* ───────── paleta Roberta Forgerini (extraída do logo) ───────── */
+  :root {
+    --blush:        #E8C4BC;   /* rosa principal do logo */
+    --blush-deep:   #C4877A;   /* rosa mais escuro / destaque */
+    --blush-mid:    #D4A099;
+    --blush-pale:   #F5E4E0;
+    --blush-light:  #FAF0EE;
+
+    --mocha:        #3D2520;   /* texto escuro do logo */
+    --mocha-mid:    #6B3D36;
+    --mocha-soft:   #8C5A52;
+
+    --sage:         #A8B89A;   /* complementar neutro suave */
+    --sage-light:   #C8D8BC;
+
+    --cream:        #FBF7F5;
+    --cream-warm:   #F5EAE6;
+    --ink:          #2C1512;
+    --ink-soft:     #6B4A43;
+    --line:         #E5D0CB;
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: "DM Sans", system-ui, sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  img { display: block; max-width: 100%; }
+  a { color: inherit; }
+  p { margin: 0; }
+  h1, h2, h3 {
+    font-family: "Playfair Display", serif;
+    font-weight: 500;
+    margin: 0;
+    color: var(--ink);
+  }
+
+  .script { font-family: "Dancing Script", cursive; font-weight: 400; }
+
+  /* ───────── reveal on scroll ───────── */
+  .reveal {
+    opacity: 0;
+    transform: translateY(26px);
+    transition: opacity .85s ease, transform .95s cubic-bezier(.2,.7,.2,1);
+  }
+  .reveal.in { opacity: 1; transform: none; }
+  .reveal.d1 { transition-delay: .08s; }
+  .reveal.d2 { transition-delay: .18s; }
+  .reveal.d3 { transition-delay: .30s; }
+  .reveal.d4 { transition-delay: .44s; }
+  .reveal.d5 { transition-delay: .58s; }
+  .reveal.left    { transform: translateX(-28px); }
+  .reveal.left.in { transform: none; }
+  .reveal.right    { transform: translateX(28px); }
+  .reveal.right.in { transform: none; }
+  .reveal.scale    { transform: scale(.95); }
+  .reveal.scale.in { transform: none; }
+
+  /* ───────── deco ───────── */
+  .deco {
+    position: absolute;
+    pointer-events: none;
+    opacity: .18;
+    will-change: transform;
+  }
+
+  /* ───────── wrapper ───────── */
+  .wrap {
+    width: 100%;
+    margin: 0 auto;
+    position: relative;
+    background: var(--cream);
+    overflow: hidden;
+  }
+
+  /* ───────── topbar ───────── */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    background: linear-gradient(180deg, rgba(251,247,245,.94), rgba(251,247,245,.72));
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 12px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid rgba(229,208,203,.45);
+    transition: padding .3s ease;
+  }
+  .topbar.compact { padding: 7px 18px; }
+
+  .topbar-inner {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .topbar-name {
+    font-family: "Playfair Display", serif;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--mocha);
+    letter-spacing: .01em;
+  }
+
+  .topbar-crp {
+    font-size: 10.5px;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+
+  .topbar-divider {
+    width: 1px;
+    height: 28px;
+    background: var(--line);
+  }
+
+  /* ───────── hero ───────── */
+  .hero {
+    position: relative;
+    padding: 36px 22px 48px;
+    background:
+      radial-gradient(110% 55% at 80% 0%, rgba(196,135,122,.15), transparent 55%),
+      radial-gradient(80% 60% at 10% 90%, rgba(232,196,188,.18), transparent 55%),
+      linear-gradient(160deg, #FBF7F5 0%, #F5EAE6 60%, #EDE0DC 100%);
+    overflow: hidden;
+  }
+
+  .hero-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 10.5px;
+    letter-spacing: .34em;
+    text-transform: uppercase;
+    color: var(--mocha-mid);
+    font-weight: 500;
+  }
+
+  .eyebrow::before {
+    content: "";
+    width: 22px;
+    height: 1px;
+    background: var(--mocha-mid);
+  }
+
+  .hero h1 {
+    font-size: 40px;
+    line-height: 1.02;
+    margin-top: 16px;
+    text-align: center;
+  }
+
+  .hero h1 .name {
+    display: block;
+    font-family: "Dancing Script", cursive;
+    font-weight: 600;
+    font-size: 60px;
+    line-height: .95;
+    color: var(--mocha);
+    margin-bottom: -4px;
+  }
+
+  .hero h1 .name-sub {
+    display: block;
+    font-family: "Dancing Script", cursive;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: .65;
+    color: var(--mocha);
+  }
+
+  .hero h1 .role {
+    display: block;
+    font-size: 19px;
+    font-style: italic;
+    font-weight: 300;
+    color: var(--ink-soft);
+    margin-top: 20px;
+    letter-spacing: .015em;
+  }
+
+  .badge-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    margin-top: 18px;
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 11px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+
+  .badge-blush {
+    background: rgba(232,196,188,.3);
+    color: var(--mocha-mid);
+    border: 1px solid rgba(196,135,122,.35);
+  }
+
+  .badge-sage {
+    background: rgba(168,184,154,.2);
+    color: #5a6e50;
+    border: 1px solid rgba(168,184,154,.4);
+  }
+
+  /* foto frame */
+  .photo-frame {
+    position: relative;
+    margin: 28px auto 0;
+    width: 80%;
+    max-width: 480px;
+    aspect-ratio: 4/5;
+    border-radius: 30px 30px 60% 60% / 30px 30px 50% 50%;
+    overflow: visible;
+    box-shadow:
+      0 32px 56px -28px rgba(61,37,32,.35),
+      0 8px 18px -10px rgba(44,21,18,.15);
+  }
+
+  .photo-frame::after {
+    content: "";
+    position: absolute;
+    inset: 7px;
+    border: 1px solid rgba(255,255,255,.45);
+    border-radius: 24px 24px 56% 56% / 24px 24px 44% 44%;
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .photo-frame img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 30px 30px 60% 60% / 30px 30px 50% 50%;
+    border: 1px solid rgba(229,208,203,.8);
+  }
+
+  .photo-tag {
+    position: absolute;
+    left: 14px;
+    bottom: 14px;
+    z-index: 3;
+    background: rgba(61,37,32,.88);
+    color: var(--cream);
+    font-size: 9.5px;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 999px;
+    backdrop-filter: blur(6px);
+    font-weight: 500;
+    box-shadow: 0 4px 12px -4px rgba(61,37,32,.4);
+    white-space: nowrap;
+  }
+
+  /* botões */
+  .hero-cta {
+    display: block;
+    margin-top: 24px;
+    text-align: center;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 16px 24px;
+    border-radius: 999px;
+    font-family: "DM Sans";
+    font-weight: 500;
+    font-size: 13.5px;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: transform .25s ease, box-shadow .25s ease, background .25s ease;
+    cursor: pointer;
+    border: none;
+  }
+
+  .btn-primary {
+    background: var(--mocha);
+    color: var(--cream);
+    box-shadow: 0 14px 26px -12px rgba(61,37,32,.5);
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    background: var(--ink);
+    box-shadow: 0 18px 30px -12px rgba(44,21,18,.6);
+  }
+
+  .btn-ghost {
+    background: transparent;
+    color: var(--mocha);
+    border: 1.5px solid var(--mocha-mid);
+  }
+
+  .btn-ghost:hover { background: rgba(61,37,32,.08); }
+
+  .btn .arrow { transition: transform .25s ease; }
+  .btn:hover .arrow { transform: translateX(4px); }
+
+  /* scroll cue */
+  .scroll-cue {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    margin: 30px auto 0;
+    font-size: 9.5px;
+    letter-spacing: .34em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    opacity: .5;
+  }
+
+  .scroll-cue .line {
+    width: 1px;
+    height: 34px;
+    background: linear-gradient(to bottom, var(--ink-soft), transparent);
+    animation: lineAnim 1.9s ease-in-out infinite;
+  }
+
+  @keyframes lineAnim {
+    0%   { transform: scaleY(.2); transform-origin: top; }
+    50%  { transform: scaleY(1);  transform-origin: top; }
+    51%  { transform: scaleY(1);  transform-origin: bottom; }
+    100% { transform: scaleY(.2); transform-origin: bottom; }
+  }
+
+  /* ───────── seções gerais ───────── */
+  section {
+    padding: 64px 22px;
+    position: relative;
+  }
+
+  section > * {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .section-label {
+    display: block;
+    font-size: 10.5px;
+    letter-spacing: .38em;
+    text-transform: uppercase;
+    color: var(--mocha-mid);
+    font-weight: 500;
+    text-align: center;
+    margin: auto;
+  }
+
+  .section-title {
+    font-family: "Playfair Display", serif;
+    font-size: 34px;
+    line-height: 1.08;
+    font-weight: 500;
+    margin-top: 12px;
+  }
+
+  .section-title em {
+    font-family: "Dancing Script", cursive;
+    font-style: normal;
+    color: var(--mocha);
+    font-size: 54px;
+    line-height: .6;
+    display: inline-block;
+    transform: translateY(6px);
+  }
+
+  .section-lede {
+    margin-top: 16px;
+    color: var(--ink-soft);
+    font-size: 15.5px;
+  }
+
+  /* ───────── sobre ───────── */
+  .about { background: var(--cream-warm); }
+
+  .about .quote {
+    margin-top: 28px;
+    padding: 26px 22px;
+    border-radius: 24px;
+    background: #fff;
+    border: 1px solid var(--line);
+    position: relative;
+  }
+
+  .about .quote::before {
+    content: "\201C";
+    position: absolute;
+    top: -20px;
+    left: 18px;
+    font-family: "Playfair Display", serif;
+    font-size: 80px;
+    color: var(--blush);
+    line-height: 1;
+  }
+
+  .about .quote p {
+    font-family: "Playfair Display", serif;
+    font-style: italic;
+    font-size: 18px;
+    line-height: 1.45;
+    color: var(--ink);
+  }
+
+  .about .quote .sig {
+    margin-top: 14px;
+    font-family: "Dancing Script", cursive;
+    font-size: 30px;
+    color: var(--mocha);
+  }
+
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-top: 28px;
+  }
+
+  .stat {
+    text-align: center;
+    padding: 18px 10px;
+    background: #fff;
+    border-radius: 18px;
+    border: 1px solid var(--line);
+  }
+
+  .stat .n {
+    font-family: "Playfair Display", serif;
+    font-size: 28px;
+    color: var(--mocha);
+    line-height: 1;
+    font-weight: 500;
+  }
+
+  .stat .l {
+    font-size: 10px;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin-top: 6px;
+  }
+
+  /* ───────── método ───────── */
+  .method {
+    background: linear-gradient(160deg, var(--mocha) 0%, var(--mocha-mid) 100%);
+    color: var(--cream);
+    padding-bottom: 80px;
+    text-align: center;
+  }
+
+  .method .section-label { color: var(--blush-light); }
+  .method .section-title { color: var(--cream); }
+  .method .section-title em { color: var(--blush); }
+  .method .section-lede {
+    color: rgba(251,247,245,.75);
+    max-width: 680px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .method .crest {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    margin-top: 8px;
+  }
+
+  .method .crest .h-line {
+    height: 1px;
+    width: 44px;
+    background: var(--blush);
+  }
+
+  .method .crest .dot {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--blush);
+  }
+
+  .method-card {
+    margin-top: 30px;
+    background: rgba(255,255,255,.07);
+    border: 1px solid rgba(255,255,255,.14);
+    border-radius: 26px;
+    overflow: hidden;
+  }
+
+  .method-card .head {
+    padding: 26px 24px 18px;
+    border-bottom: 1px solid rgba(255,255,255,.12);
+  }
+
+  .method-card .head h3 {
+    font-size: 26px;
+    text-align: left;
+    color: var(--cream);
+  }
+
+  .method-card .head h3 em {
+    font-family: "Dancing Script";
+    font-style: normal;
+    color: var(--blush);
+    font-size: 42px;
+    display: block;
+    line-height: .75;
+    margin-bottom: 2px;
+  }
+
+  .method-card .head .tag {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 10px;
+    letter-spacing: .28em;
+    text-transform: uppercase;
+    color: var(--blush-light);
+    font-weight: 500;
+  }
+
+  .pillars { display: flex; flex-direction: column; }
+
+  .pillar {
+    display: flex;
+    gap: 16px;
+    padding: 20px 24px;
+    border-bottom: 1px solid rgba(255,255,255,.1);
+    text-align: left;
+  }
+
+  .pillar:last-child { border-bottom: none; }
+
+  .pillar .num {
+    font-family: "Playfair Display", serif;
+    font-size: 28px;
+    color: var(--blush);
+    width: 36px;
+    flex: none;
+    font-style: italic;
+  }
+
+  .pillar h4 {
+    font-family: "Playfair Display", serif;
+    font-size: 18px;
+    margin: 0 0 4px;
+    font-weight: 500;
+    color: var(--cream);
+  }
+
+  .pillar p {
+    font-size: 14px;
+    color: rgba(251,247,245,.7);
+  }
+
+  /* ───────── benefícios ───────── */
+  .benefits { background: var(--cream); }
+
+  .benefit-list {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .benefit {
+    display: grid;
+    grid-template-columns: 52px 1fr;
+    gap: 16px;
+    align-items: center;
+    padding: 18px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    transition: transform .3s ease, box-shadow .3s ease;
+  }
+
+  .benefit:hover {
+    transform: translateX(4px);
+    box-shadow: 0 14px 26px -16px rgba(61,37,32,.25);
+  }
+
+  .b-ico {
+    width: 52px;
+    height: 52px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, var(--blush-pale), var(--blush-light));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--mocha-mid);
+    flex-shrink: 0;
+  }
+
+  .b-ico svg { width: 24px; height: 24px; }
+
+  .benefit h4 {
+    font-family: "Playfair Display", serif;
+    font-size: 17px;
+    font-weight: 500;
+    margin: 0;
+    color: var(--ink);
+  }
+
+  .benefit p {
+    font-size: 13px;
+    color: var(--ink-soft);
+    margin-top: 2px;
+  }
+
+  /* ───────── jornada ───────── */
+  .journey {
+    background: linear-gradient(160deg, var(--cream-warm) 0%, var(--blush-pale) 100%);
+  }
+
+  .steps {
+    margin-top: 34px;
+    position: relative;
+    padding-left: 22px;
+  }
+
+  .steps::before {
+    content: "";
+    position: absolute;
+    left: 6px;
+    top: 8px;
+    bottom: 8px;
+    width: 1px;
+    background: linear-gradient(to bottom, var(--mocha), transparent);
+  }
+
+  .step {
+    position: relative;
+    padding: 0 0 28px 18px;
+  }
+
+  .step:last-child { padding-bottom: 0; }
+
+  .step::before {
+    content: "";
+    position: absolute;
+    left: -22px;
+    top: 6px;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background: var(--cream-warm);
+    border: 2px solid var(--mocha);
+  }
+
+  .step.active::before { background: var(--mocha); }
+
+  .step .k {
+    font-size: 10px;
+    letter-spacing: .3em;
+    text-transform: uppercase;
+    color: var(--mocha-mid);
+    font-weight: 500;
+  }
+
+  .step h4 {
+    font-family: "Playfair Display", serif;
+    font-size: 20px;
+    font-weight: 500;
+    margin: 4px 0;
+  }
+
+  .step p { font-size: 14px; color: var(--ink-soft); }
+
+  /* ───────── depoimento ───────── */
+  .testimonial { background: var(--cream); }
+
+  .t-card {
+    margin-top: 28px;
+    padding: 28px 22px;
+    border-radius: 24px;
+    background: linear-gradient(155deg, var(--cream-warm), var(--blush-pale));
+    border: 1px solid var(--line);
+    position: relative;
+  }
+
+  .t-card p.q {
+    font-family: "Playfair Display", serif;
+    font-size: 20px;
+    line-height: 1.5;
+    font-style: italic;
+    color: var(--ink);
+  }
+
+  .t-card .who {
+    margin-top: 18px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .t-card .av {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--blush), var(--blush-deep));
+    border: 1px solid #fff;
+    flex-shrink: 0;
+  }
+
+  .t-card .who .n { font-weight: 500; font-size: 13px; }
+  .t-card .who .d { font-size: 11.5px; color: var(--ink-soft); }
+
+  /* ───────── cta final ───────── */
+  .cta {
+    background: linear-gradient(160deg, var(--blush-pale) 0%, var(--blush-light) 100%);
+    padding: 80px 22px;
+  }
+
+  .cta .section-label { color: var(--mocha-mid); }
+
+  .cta h2 {
+    color: var(--mocha);
+    font-size: 36px;
+    line-height: 1.05;
+    margin-top: 12px;
+  }
+
+  .cta h2 em {
+    font-family: "Dancing Script";
+    font-style: normal;
+    font-size: 52px;
+    line-height: .6;
+    display: inline-block;
+    color: var(--mocha);
+  }
+
+  .cta .section-lede { color: var(--mocha-soft); }
+
+  .cta .actions {
+    margin-top: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+  }
+
+  /* ───────── footer ───────── */
+  footer {
+    background: var(--mocha);
+    color: var(--cream);
+    text-align: center;
+    padding: 40px 22px;
+  }
+
+  .f-logo {
+    font-family: "Dancing Script", cursive;
+    font-size: 34px;
+    font-weight: 600;
+    color: var(--cream);
+  }
+
+  .f-role {
+    font-size: 11px;
+    letter-spacing: .3em;
+    text-transform: uppercase;
+    color: var(--blush);
+    margin-top: 4px;
+  }
+
+  .f-crp {
+    font-size: 11px;
+    color: rgba(251,247,245,.5);
+    margin-top: 4px;
+    letter-spacing: .1em;
+  }
+
+  .socials {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 22px;
+  }
+
+  .socials a {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid rgba(251,247,245,.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--cream);
+    transition: background .25s, border-color .25s;
+  }
+
+  .socials a:hover {
+    background: rgba(251,247,245,.1);
+    border-color: rgba(251,247,245,.4);
+  }
+
+  .socials svg { width: 18px; height: 18px; }
+
+  .small {
+    font-size: 11px;
+    color: rgba(251,247,245,.35);
+    margin-top: 20px;
+  }
+
+  /* ───────── desktop ≥ 880px ───────── */
+  @media (min-width: 880px) {
+
+    body { font-size: 17px; }
+    section { padding: 110px 48px; }
+
+    .topbar { padding: 18px 48px; }
+    .topbar.compact { padding: 9px 48px; }
+
+    .hero {
+      padding: 40px 48px 80px;
+      min-height: calc(100vh - 90px);
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-inner {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 60px;
+      align-items: center;
+      width: 100%;
+    }
+
+    .hero-left { display: contents; }
+    .hero-left > .eyebrow-wrap { order: 1; }
+    .hero-left > h1            { order: 2; }
+    .hero-left > .badge-row    { order: 3; justify-content: flex-start; }
+    .hero-left > .hero-cta     { order: 4; text-align: left; }
+    .hero-left > .scroll-cue   { order: 5; align-items: flex-start; }
+
+    .photo-frame {
+      order: 0;
+      margin: 0;
+      width: 100%;
+      max-width: 480px;
+      justify-self: end;
+      grid-column: 2;
+      grid-row: 1 / span 5;
+      align-self: center;
+    }
+
+    .hero h1 { font-size: 56px; margin-top: 18px; text-align: left; line-height: .95; }
+    .hero h1 .name { font-size: 100px; margin-bottom: -8px; }
+    .hero h1 .name-sub { font-size: 82px; line-height: .7; }
+    .hero h1 .role { font-size: 26px; margin-top: 28px; }
+
+    .hero-cta { flex-direction: row; gap: 14px; margin-top: 34px; }
+
+    .section-title { font-size: 52px; }
+    .section-title em { font-size: 80px; transform: translateY(10px); }
+    .section-lede { font-size: 17.5px; max-width: 680px; }
+
+    .about > * { max-width: 1100px; }
+    .about .quote { margin-top: 40px; padding: 38px 44px; max-width: 820px; }
+    .about .quote p { font-size: 24px; }
+    .about .quote .sig { font-size: 36px; }
+    .stats { margin-top: 44px; gap: 20px; max-width: 820px; }
+    .stat .n { font-size: 40px; }
+
+    .method-card {
+      margin-top: 44px;
+      max-width: 1000px;
+      display: grid;
+      grid-template-columns: 360px 1fr;
+      align-items: stretch;
+    }
+
+    .method-card .head {
+      border-bottom: none;
+      border-right: 1px solid rgba(255,255,255,.12);
+      padding: 44px 36px;
+    }
+
+    .method-card .head h3 { font-size: 32px; }
+    .method-card .head h3 em { font-size: 56px; }
+    .pillars { justify-content: center; }
+    .pillar { padding: 28px 32px; }
+    .pillar h4 { font-size: 20px; }
+    .pillar p { font-size: 15px; }
+
+    .benefit-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-top: 44px;
+      max-width: 1000px;
+    }
+
+    .benefit { padding: 22px; }
+    .benefit h4 { font-size: 19px; }
+
+    .steps {
+      margin-top: 52px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+      padding-left: 0;
+      max-width: 1100px;
+    }
+
+    .steps::before {
+      left: 0; right: 0; top: 13px; bottom: auto;
+      width: auto; height: 1px;
+      background: linear-gradient(to right, transparent, var(--mocha), transparent);
+    }
+
+    .step { padding: 32px 0 0; }
+    .step::before { left: 0; top: 7px; }
+    .step.active::before { box-shadow: 0 0 0 6px rgba(61,37,32,.12); }
+    .step h4 { font-size: 21px; }
+
+    .t-card { margin-top: 44px; padding: 44px 52px; max-width: 860px; }
+    .t-card p.q { font-size: 26px; }
+
+    .cta { padding: 120px 48px; text-align: center; }
+    .cta > * { max-width: 760px; }
+    .cta h2 { font-size: 56px; }
+    .cta .actions { flex-direction: row; justify-content: center; gap: 14px; margin-top: 34px; }
+  }
+
+  @media (min-width: 1200px) {
+    .hero h1 .name { font-size: 116px; }
+    .hero h1 .name-sub { font-size: 96px; }
+    .section-title { font-size: 60px; }
+  }
+
+</style>
+</head>
+<body>
+
+<div class="wrap" id="wrap">
+
+  <!-- TOPBAR -->
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <div>
+        <div class="topbar-name">Roberta Forgerini</div>
+        <div class="topbar-crp">Psicóloga Clínica · CRP 06/162743</div>
+      </div>
+      <div class="topbar-divider"></div>
+      <a class="btn btn-primary" href="#cta" style="padding:10px 18px; font-size:11.5px;">Agendar consulta →</a>
+    </div>
+  </header>
+
+  <!-- HERO / SOBRE -->
+  <section class="hero" id="sobre" data-screen-label="01 Sobre">
+
+    <svg class="deco" style="top:20px; right:-30px; width:150px;" viewBox="0 0 120 120" data-parallax="0.22" aria-hidden="true">
+      <circle cx="60" cy="60" r="50" fill="none" stroke="#E8C4BC" stroke-width="1"/>
+      <circle cx="60" cy="60" r="35" fill="none" stroke="#E8C4BC" stroke-width="0.5"/>
+    </svg>
+    <svg class="deco" style="bottom:80px; left:-40px; width:160px;" viewBox="0 0 120 120" data-parallax="0.15" aria-hidden="true">
+      <circle cx="60" cy="60" r="50" fill="none" stroke="#C4877A" stroke-width="1"/>
+    </svg>
+
+    <div class="hero-inner">
+      <div class="hero-left">
+
+        <div class="photo-frame reveal scale d1">
+          <span class="photo-tag">Psic. Roberta Forgerini</span>
+          <img src="perfil.webp" alt="Foto da Psicóloga Roberta Forgerini">
+        </div>
+
+        <div class="eyebrow-wrap reveal d2">
+          <span class="eyebrow">Psicologia Clínica · TCC · São Carlos</span>
+        </div>
+
+        <h1 class="reveal d3">
+          <span class="name">Roberta</span>
+          <span class="name-sub">Forgerini</span>
+          <span class="role">Dê a si mesmo a chance de<br/>questionar o que parece absoluto.</span>
+        </h1>
+
+        <div class="badge-row reveal d4">
+          <span class="badge badge-blush">TCC</span>
+          <span class="badge badge-sage">Presencial · On-line</span>
+          <span class="badge badge-blush">São Carlos/SP</span>
+          <span class="badge badge-sage">CRP 06/162743</span>
+        </div>
+
+        <div class="hero-cta reveal d5">
+          <a class="btn btn-primary" href="#cta">
+            Agendar consulta
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="btn btn-ghost" href="#abordagem">
+            Conheça a abordagem
+          </a>
+        </div>
+
+        <div class="scroll-cue reveal d5">
+          <span>Saiba mais</span>
+          <span class="line"></span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE expandido -->
+  <section class="about" data-screen-label="02 Sobre">
+    <span class="section-label reveal">Quem está aqui por você</span>
+    <h2 class="section-title reveal d1">Cuidado com <em>propósito</em></h2>
+    <p class="section-lede reveal d2">Sou Roberta Forgerini, Psicóloga Clínica especialista em Terapia Cognitivo Comportamental (TCC). Realizo atendimentos presenciais em São Carlos/SP e on-line para todo o Brasil. Meu trabalho une escuta acolhedora, técnica baseada em evidências e um olhar profundo sobre quem você quer ser.</p>
+
+    <div class="quote reveal d3">
+      <p>Muitas vezes, o desânimo que sentimos não é falta de metas — é falta de direção. Uma desconexão com nossos valores. O sentido da vida não é algo que você encontra pronto. É algo construído a cada pequena escolha alinhada com o que é importante para você.</p>
+      <div class="sig">Roberta Forgerini</div>
+    </div>
+
+    <div class="stats">
+      <div class="stat reveal d2">
+        <div class="n">CRP</div>
+        <div class="l">06/162743</div>
+      </div>
+      <div class="stat reveal d3">
+        <div class="n">Online</div>
+        <div class="l">e Presencial</div>
+      </div>
+      <div class="stat reveal d4">
+        <div class="n">TCC</div>
+        <div class="l">Especialista</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABORDAGEM -->
+  <section class="method" id="abordagem" data-screen-label="03 Abordagem">
+    <span class="section-label reveal">Minha prática</span>
+    <h2 class="section-title reveal d1">
+      <em>Terapia</em><br/>
+      Cognitivo Comportamental
+    </h2>
+    <div class="crest reveal d2">
+      <span class="h-line"></span>
+      <span class="dot"></span>
+      <span class="h-line"></span>
+    </div>
+    <p class="section-lede reveal d3">Uma abordagem baseada em evidências que conecta pensamentos, emoções e comportamentos — transformando padrões que limitam sua qualidade de vida e te reconectando com seus valores mais profundos.</p>
+
+    <div class="method-card reveal scale d2">
+      <div class="head">
+        <h3><em>Três</em> pilares · um caminho mais leve</h3>
+        <span class="tag">Atendimento individualizado · Presencial & On-line</span>
+      </div>
+      <div class="pillars">
+        <div class="pillar">
+          <span class="num">01</span>
+          <div>
+            <h4>Ansiedade & Depressão</h4>
+            <p>Ferramentas práticas para compreender e transformar os pensamentos que alimentam o sofrimento emocional.</p>
+          </div>
+        </div>
+        <div class="pillar">
+          <span class="num">02</span>
+          <div>
+            <h4>Valores & Direção de Vida</h4>
+            <p>Reconectar-se com o que realmente importa para você — e construir uma vida com sentido a cada escolha.</p>
+          </div>
+        </div>
+        <div class="pillar">
+          <span class="num">03</span>
+          <div>
+            <h4>Autoconhecimento & Mudança</h4>
+            <p>Questionar crenças absolutas, expandir a visão de si mesmo e criar novos padrões de pensamento e ação.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFÍCIOS -->
+  <section class="benefits" data-screen-label="04 Benefícios">
+    <span class="section-label reveal">O que muda em você</span>
+    <h2 class="section-title reveal d1">Resultados que você <em>sente</em></h2>
+    <p class="section-lede reveal d2">Mais do que consultas — um espaço seguro para se reconhecer, se reorganizar e florescer.</p>
+
+    <div class="benefit-list">
+      <div class="benefit reveal left d1">
+        <div class="b-ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+            <path d="M8 13s1.5 2 4 2 4-2 4-2"/>
+            <path d="M9 9h.01M15 9h.01"/>
+          </svg>
+        </div>
+        <div>
+          <h4>Equilíbrio emocional</h4>
+          <p>Ferramentas reais para lidar com ansiedade, pensamentos intrusivos e sobrecarga do dia a dia.</p>
+        </div>
+      </div>
+
+      <div class="benefit reveal left d2">
+        <div class="b-ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="12" y1="8" x2="12" y2="12"/>
+            <line x1="12" y1="16" x2="12.01" y2="16"/>
+          </svg>
+        </div>
+        <div>
+          <h4>Clareza de valores</h4>
+          <p>Descobrir quem você quer ser e alinhar suas escolhas diárias com o que realmente importa.</p>
+        </div>
+      </div>
+
+      <div class="benefit reveal left d3">
+        <div class="b-ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+        </div>
+        <div>
+          <h4>Autoconhecimento profundo</h4>
+          <p>Entender seus padrões de pensamento e tomar decisões mais conscientes e alinhadas a você.</p>
+        </div>
+      </div>
+
+      <div class="benefit reveal left d4">
+        <div class="b-ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+          </svg>
+        </div>
+        <div>
+          <h4>Qualidade de vida real</h4>
+          <p>Sair do piloto automático e construir uma rotina com mais sentido, presença e bem-estar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JORNADA -->
+  <section class="journey" data-screen-label="05 Jornada">
+    <span class="section-label reveal">Como funciona</span>
+    <h2 class="section-title reveal d1">A sua jornada, <em>passo a passo</em></h2>
+
+    <div class="steps">
+      <div class="step active reveal left d1">
+        <div class="k">Etapa 01</div>
+        <h4>Primeiro contato</h4>
+        <p>Me chame pelo WhatsApp — conversamos sem compromisso sobre o que você está vivendo.</p>
+      </div>
+      <div class="step reveal left d2">
+        <div class="k">Etapa 02</div>
+        <h4>Sessão inicial</h4>
+        <p>Escuta acolhedora para entender sua história, seus desafios e o que você busca transformar.</p>
+      </div>
+      <div class="step reveal left d3">
+        <div class="k">Etapa 03</div>
+        <h4>Processo terapêutico</h4>
+        <p>Encontros regulares — presenciais em São Carlos ou on-line — com técnicas de TCC adaptadas à sua realidade.</p>
+      </div>
+      <div class="step reveal left d4">
+        <div class="k">Etapa 04</div>
+        <h4>Florescimento</h4>
+        <p>Você sai do processo com mais clareza, direção e recursos internos para viver cada fase.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTO -->
+  <section class="testimonial" data-screen-label="06 Depoimento">
+    <span class="section-label reveal">Quem viveu, conta</span>
+    <h2 class="section-title reveal d1">Histórias que <em>transformam</em></h2>
+
+    <div class="t-card reveal scale d2">
+      <p class="q">Eu me sentia perdida, sem saber para onde ir. Com a Roberta aprendi a olhar para os meus valores — e isso mudou completamente como eu enxergo minhas escolhas. A terapia me devolveu o senso de direção e a segurança de mim mesma.</p>
+      <div class="who">
+        <div class="av"></div>
+        <div>
+          <div class="n">Ana P., 34 anos</div>
+          <div class="d">Paciente · Atendimento On-line</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta" id="cta" data-screen-label="07 Agendar">
+    <span class="section-label reveal">Próximo passo</span>
+    <h2 class="serif reveal d1">Pronto para se <em>reconectar</em><br/>com quem você quer ser?</h2>
+    <p class="section-lede reveal d2">Vagas limitadas por mês. Comece com uma conversa — é onde tudo pode mudar.</p>
+
+    <div class="actions reveal d3">
+      <a class="btn btn-primary" href="https://wa.me/5516988262914" target="_blank" rel="noopener">
+        Falar pelo WhatsApp
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="btn btn-ghost" href="https://www.instagram.com/robertaforgerinipsi/" target="_blank" rel="noopener">
+        Ver no Instagram
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="f-logo">Roberta Forgerini</div>
+    <div class="f-role">Psicóloga Clínica · Especialista em TCC</div>
+    <div class="f-crp">CRP 06/162743 · São Carlos, SP</div>
+    <div class="socials">
+      <a href="https://www.instagram.com/robertaforgerinipsi/" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+          <rect x="3" y="3" width="18" height="18" rx="5"/>
+          <circle cx="12" cy="12" r="4"/>
+          <circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/>
+        </svg>
+      </a>
+      <a href="https://wa.me/5516988262914" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+        </svg>
+      </a>
+    </div>
+    <div class="small">© 2026 · Feito com cuidado</div>
+  </footer>
+
+</div>
+
+<script>
+  // Reveal on scroll
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // Parallax + topbar compact
+  const decos  = document.querySelectorAll('[data-parallax]');
+  const topbar = document.getElementById('topbar');
+
+  const onScroll = () => {
+    const y = window.scrollY;
+
+    decos.forEach(d => {
+      const f = parseFloat(d.dataset.parallax || 0.2);
+      d.style.transform = `translateY(${y * f}px)`;
+    });
+
+    topbar.classList.toggle('compact', y > 30);
+  };
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // smooth scroll
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const target = document.getElementById(a.getAttribute('href').slice(1));
+      if (target) {
+        e.preventDefault();
+        window.scrollTo({ top: target.offsetTop, behavior: 'smooth' });
+      }
+    });
+  });
+</script>
+</body>
+</html>
